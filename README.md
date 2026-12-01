@@ -1,0 +1,2 @@
+# Comparative-Analysis-of-Machine-Learning-Models-for-Prompt-Injection-Detection-in-LLM-Applications
+Comparative study of 5 ML models (Logistic Regression, Naive Bayes, Linear SVM, Random Forest, XGBoost) for detecting prompt injection attacks on LLMs. Leakage-free pipeline, TF-IDF + handcrafted features, tuned with cross-validation. Best model: Linear SVM (F1 0.993). Python, scikit-learn, XGBoost.
